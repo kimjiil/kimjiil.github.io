@@ -16,7 +16,7 @@ tags:
 
 키 30 cm쯤 되는 오리(라고 쓰고 닭 볏을 단) 로봇 **MicroDak**을 만들고 있다. 서보 모터 15개로 두 다리와 목·머리·부리를 움직이고, 몸통 안의 작은 리눅스 보드가 1초에 50번 IMU를 읽어 강화학습으로 학습한 정책을 돌린다. 출력 부품은 전부 3D 프린터로 직접 뽑는다.
 
-9월에 시작해 지금(12월 초) 부품을 다 출력해 조립하고, 서보 14개 설정을 마친 뒤 처음 힘을 넣어 보는 단계까지 왔다. 그동안 팀 블로그([Physical AI 드림팀](https://ditis3g.github.io/microdak/))에 짧은 진행 기록을 올려 왔는데, 여기서는 그걸 한 편으로 묶고 그 사이에 있었던 시행착오를 정리해 둔다.
+9월에 시작해 지금(12월 초) 부품을 다 출력해 조립하고, 서보 14개 설정을 마친 뒤 처음 힘을 넣어 보는 단계까지 왔다. 여기서는 그동안의 과정과 시행착오를 한 편으로 정리해 둔다.
 
 ## 출발점 — MicroDuck
 
@@ -186,5 +186,4 @@ Radxa에서 돌리는 스크립트는 이렇게 정리됐다.
 
 ---
 
-- 팀 블로그 진행 기록: [MicroDak 마이크로닥 작업실](https://ditis3g.github.io/microdak/)
 - 원본: [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck), [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl), [elec_RPI_Robot_HAT](https://github.com/pollen-robotics/elec_RPI_Robot_HAT)
