@@ -39,7 +39,6 @@ export const NAV_ITEMS: NavItem[] = [
     sublinks: [
       { title: "Object Detection", href: "/projects/object-detection-project" },
       { title: "Reinforcement Learning", href: "/projects/reinforcement-learning-project" },
-      { title: "Robotics", href: "/projects/robotics-project" },
     ],
   },
   { title: "Graph", href: "/graph" },
@@ -61,7 +60,6 @@ export const CATEGORIES: Record<string, { section: string; label: string }> = {
   "etc": { section: "study", label: "etc" },
   "object-detection-project": { section: "projects", label: "Object Detection" },
   "reinforcement-learning-project": { section: "projects", label: "Reinforcement Learning" },
-  "robotics-project": { section: "projects", label: "Robotics" },
 };
 
 export const SECTIONS: Record<string, { title: string; desc: string }> = {
